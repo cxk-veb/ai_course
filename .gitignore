@@ -1,0 +1,12 @@
+# Local secrets / machine-specific settings
+backend/app/settings.local.yaml
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# Virtual environments
+**/.venv/
+
+# Downloaded embedding weights (optional local cache)
+backend/models/
