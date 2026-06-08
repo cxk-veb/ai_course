@@ -1,0 +1,7 @@
+# Copy/rename to: `app/settings.local.yaml` (this filename is gitignored)
+#
+# Put your real API keys ONLY here.
+
+llm:
+  # Paste your NEW rotated API key here (do not share it in chat/screenshots).
+  openai_api_key: "sk-8bc3c1949b9443d7a7c0b4e47fad4740"
